@@ -1,4 +1,8 @@
+v1.0.8 jlambertson 2026-12-01
+- changing default timezone setting to display Central timezone
+
 v1.0.7 jlambertson 2026-11-12
+- adding  timezone import
 
 v1.0.6 jlambertson 2026-11-10
 - adding listing and read only IDs to both news views in admin
