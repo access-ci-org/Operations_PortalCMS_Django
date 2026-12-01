@@ -1,3 +1,6 @@
+v1.0.9 jlambertson 2026-12-01
+- updating cert verify and follow status for django-runner (ops-runner)
+
 v1.0.8 jlambertson 2026-12-01
 - changing default timezone setting to display Central timezone
 
