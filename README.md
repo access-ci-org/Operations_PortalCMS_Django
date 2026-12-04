@@ -46,6 +46,8 @@ For the supported local development environment, use the
 repository. Runtime and deployment configuration is maintained separately and is not
 part of this source tree.
 
+The encrypted values in `Operations_CMS_Infrastructure/ansible/passwords.yml` are also stored in AWS Secrets Manager.
+
 ## Technology Stack
 
 - **Python:** >=3.12,<3.13
